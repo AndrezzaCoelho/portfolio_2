@@ -14,8 +14,6 @@ import monksImg from './assets/monks.png';
 import robonotasImg from './assets/robonotas.png';
 import amigoSecretoImg from './assets/amigo-secreto.png';
 import perfilUsuarioImg from './assets/perfil-usuario.png';
-import portfolioWebImg from './assets/portfolio-web.png';
-import jogoAmigoSecretoImg from './assets/jogo-amigo-secreto.png';
 
 // Objeto de dados para evitar repetição de HTML (Código DRY)
 const PROJETOS_DATA = [
@@ -135,26 +133,6 @@ const PROJETOS_DATA = [
     badges: ['JavaScript', 'HTML5/CSS3', 'Vercel'],
     demo: 'https://tropicalia-flowers-jcjulio20060s-projects.vercel.app',
     repo: 'https://github.com/AndrezzaCoelho/Tropicalia_Flowers01'
-  },
-  {
-    id: 'portfolio-web',
-    tag: 'FRONT-END / PORTFÓLIO',
-    titulo: 'Portfólio Web',
-    descricao: 'Primeira versão do meu portfólio de desenvolvimento web, vitrine dos projetos e da minha transição de carreira para a tecnologia.',
-    imagem: portfolioWebImg,
-    badges: ['HTML5', 'CSS3', 'JavaScript'],
-    demo: 'https://andrezzacoelho.github.io/portfolio-web-andrezza/',
-    repo: 'https://github.com/AndrezzaCoelho/portfolio-web-andrezza'
-  },
-  {
-    id: 'estudos-git',
-    tag: 'ESTUDOS / GIT',
-    titulo: 'Jornada de Estudos em Git',
-    descricao: 'Repositório que documenta minha jornada de aprendizado em Git, dos comandos básicos aos conceitos avançados de controle de versão, com exemplos práticos e anotações.',
-    imagem: jogoAmigoSecretoImg,
-    badges: ['Git', 'GitHub', 'Controle de Versão'],
-    demo: 'https://andrezzacoelho.github.io/jogo_amigo_secreto/',
-    repo: 'https://github.com/AndrezzaCoelho/jogo_amigo_secreto'
   }
 ];
 
