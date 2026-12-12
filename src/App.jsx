@@ -108,10 +108,10 @@ const PROJETOS_DATA = [
     id: 'perfil-usuario',
     tag: 'FULLSTACK / DESAFIO TÉCNICO',
     titulo: 'Perfil de Usuário · Sync360',
-    descricao: 'Desafio técnico fullstack de gestão de perfil de usuário, com aplicação web completa para cadastrar, editar e persistir informações de perfil de forma intuitiva.',
+    descricao: 'Desafio técnico de gestão de perfil de usuário com React: edição de dados pessoais com foto, cálculo de idade, endereço automático pela API ViaCEP e salvamento no navegador. O repositório também traz o backend em Node.js e MySQL.',
     imagem: perfilUsuarioImg,
     badges: ['React', 'Node.js', 'MySQL'],
-    demo: 'https://sync-360-desafio.vercel.app',
+    demo: 'https://andrezzacoelho.github.io/Perfil_do_usuario/',
     repo: 'https://github.com/AndrezzaCoelho/Perfil_do_usuario'
   },
   {
