@@ -465,6 +465,115 @@ html, body {
 }
 
 /* ==========================================================================
+   4B. PALAVRAS-CHAVE, EXPERIÊNCIA E HABILIDADES
+   ========================================================================== */
+.palavras-chave {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 40px;
+  max-width: 750px;
+}
+
+.palavra-chave {
+  background-color: rgba(236, 204, 109, 0.1);
+  color: var(--cor-caramelo);
+  border: 1px solid rgba(236, 204, 109, 0.35);
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.experiencia-secao, .habilidades-secao {
+  padding: 100px 10%;
+  width: 100%;
+}
+
+.experiencia-secao {
+  background-color: var(--bg-principal);
+}
+
+.habilidades-secao {
+  background-color: var(--bg-secundario);
+  border-top: 1px solid var(--borda);
+}
+
+.experiencia-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.experiencia-item {
+  background-color: var(--bg-secundario);
+  border: 1px solid var(--borda);
+  border-left: 4px solid var(--cor-caramelo);
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.experiencia-item:hover {
+  transform: translateY(-4px);
+  border-color: rgba(236, 204, 109, 0.5);
+}
+
+.experiencia-cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.experiencia-periodo {
+  color: var(--cor-caramelo);
+  font-size: 0.85rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.experiencia-empresa {
+  color: var(--texto-claro);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.habilidades-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 32px;
+  margin-top: 40px;
+}
+
+.habilidade-card {
+  background-color: var(--bg-principal);
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: var(--sombra-card);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.habilidade-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(236, 204, 109, 0.5);
+}
+
+.habilidade-card .badge {
+  font-size: 0.8rem;
+  padding: 6px 12px;
+}
+
+/* ==========================================================================
    5. RESPONSIVIDADE ADAPTADA
    ========================================================================== */
 @media (max-width: 768px) {
@@ -472,7 +581,15 @@ html, body {
     padding: 0 5%;
   }
   .nav-links {
-    gap: 16px;
+    gap: 14px;
+    font-size: 0.85rem;
+  }
+  .experiencia-secao, .habilidades-secao {
+    padding: 60px 5%;
+  }
+  .habilidades-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
   }
   .hero {
     padding: 100px 5% 40px 5%;

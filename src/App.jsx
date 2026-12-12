@@ -68,6 +68,69 @@ const PROJETOS_DATA = [
   }
 ];
 
+const EXPERIENCIAS_DATA = [
+  {
+    id: 'agr',
+    cargo: 'Estagiária de Automação',
+    empresa: 'AGR Contábil — Recife/PE',
+    periodo: 'nov/2025 – nov/2026',
+    descricao: 'Automação de processos com Python e integração e manipulação de dados entre sistemas ERP (Gclick, Jettax e Domínio). Desenvolvimento de ferramentas com Python e IA generativa, como o robô conversor de XML para Excel e o gerenciador de certificado digital, além de validação de documentos e apoio em tecnologia.',
+    badges: ['Python', 'Automação', 'ERPs', 'IA Generativa', 'Excel']
+  },
+  {
+    id: 'contax',
+    cargo: 'Atendente de Suporte',
+    empresa: 'Contax — Recife/PE',
+    periodo: 'fev/2013 – out/2013',
+    descricao: 'Atendimento e suporte ao cliente em call center, com resolução de demandas, registro de atendimentos e comunicação clara e paciente.',
+    badges: ['Suporte ao Cliente', 'Comunicação', 'Atendimento']
+  },
+  {
+    id: 'giraffas',
+    cargo: 'Operadora de Caixa',
+    empresa: 'Giraffas — Recife/PE',
+    periodo: 'fev/2011 – out/2012',
+    descricao: 'Atendimento ao cliente e operação de caixa, com responsabilidade, organização e trabalho em equipe em ambiente de ritmo intenso.',
+    badges: ['Atendimento ao Cliente', 'Organização', 'Trabalho em Equipe']
+  },
+  {
+    id: 'uninassau',
+    cargo: 'Bacharelado em Ciência da Computação',
+    empresa: 'UNINASSAU — Recife/PE',
+    periodo: '6º período · conclusão dez/2027',
+    descricao: 'Formação em andamento com projetos acadêmicos em Java, Spring Boot e Angular, além de estudos em estruturas de dados, banco de dados, linguagens formais e redes neurais.',
+    badges: ['Ciência da Computação', 'Java', 'Spring Boot', 'Angular']
+  }
+];
+
+const HABILIDADES_DATA = [
+  {
+    id: 'linguagens',
+    titulo: 'Linguagens de Programação',
+    itens: ['Python', 'JavaScript', 'TypeScript', 'Java (acadêmico)', 'SQL', 'HTML5', 'CSS3']
+  },
+  {
+    id: 'desenvolvimento',
+    titulo: 'Desenvolvimento Web e Mobile',
+    itens: ['React', 'React Native', 'Expo', 'Angular (acadêmico)', 'Spring Boot (acadêmico)', 'APIs REST', 'Vite']
+  },
+  {
+    id: 'dados',
+    titulo: 'Dados e Automação',
+    itens: ['Automação com Python', 'Análise de Dados', 'Bancos de Dados Relacionais', 'Excel Intermediário', 'Ferramentas de BI (familiaridade)', 'IA Generativa']
+  },
+  {
+    id: 'ferramentas',
+    titulo: 'Ferramentas e Sistemas',
+    itens: ['Git', 'GitHub', 'Figma', 'ERPs (Gclick, Jettax, Domínio)', 'Metodologias Ágeis', 'Linux (comandos básicos)']
+  }
+];
+
+const PALAVRAS_CHAVE = [
+  'Python', 'Automação', 'Análise de Dados', 'React', 'React Native', 'TypeScript',
+  'JavaScript', 'SQL', 'ERP', 'IA Generativa', 'Desenvolvimento Web', 'Desenvolvimento Mobile'
+];
+
 function App() {
   return (
     <div className="app-container">
@@ -79,6 +142,8 @@ function App() {
         </h2>
         <div className="nav-links">
           <a href="#sobre">Sobre</a>
+          <a href="#experiencia">Experiência</a>
+          <a href="#habilidades">Habilidades</a>
           <a href="#projetos">Projetos</a>
           <a href="#contato">Contato</a>
         </div>
@@ -87,25 +152,80 @@ function App() {
       {/* 2. SEÇÃO HERO */}
       <header id="sobre" className="hero">
         <p className="hero-tag">
-          Desenvolvedora Júnior | Python, Automação e Análise de Dados
+          Desenvolvedora Júnior | Python · Automação · Análise de Dados
         </p>
         <h1 className="hero-titulo">
-          Construindo automações robustas e <span>sistemas eficientes</span>.
+          Transformo processos manuais em <span>automações que economizam tempo</span>.
         </h1>
         <p className="hero-descricao">
-          Estudante de Ciência da Computação na UNINASSAU (6º período) com 1 ano de experiência
-          em automação com Python e integração de dados entre sistemas ERP. Desenvolvo aplicações
-          web e mobile com React, React Native e TypeScript, e transformo processos manuais em
-          soluções automatizadas. Busco uma oportunidade júnior em desenvolvimento ou automação
-          para continuar evoluindo e entregar resultados reais.
+          Sou Andrezza Coelho, desenvolvedora júnior e estudante de Ciência da Computação na
+          UNINASSAU. Tenho 1 ano de experiência prática com automação em Python, integração de
+          dados entre sistemas ERP e ferramentas com IA generativa — trabalho que reduziu tarefas
+          repetitivas e deu mais confiabilidade aos dados. Também desenvolvo aplicações web e
+          mobile com React, React Native e TypeScript, do front-end ao banco de dados. Sou focada,
+          persistente e aprendo rápido: quando assumo um problema, vou até encontrar a solução.
         </p>
+        <div className="palavras-chave">
+          {PALAVRAS_CHAVE.map((palavra) => (
+            <span className="palavra-chave" key={palavra}>{palavra}</span>
+          ))}
+        </div>
         <div className="btn-container">
           <a href="#projetos" className="btn-principal">Explorar Projetos</a>
           <a href="#contato" className="btn-secundario">Entrar em Contato</a>
         </div>
       </header>
 
-      {/* 3. SEÇÃO DE PROJETOS */}
+      {/* 3. SEÇÃO DE EXPERIÊNCIA */}
+      <section id="experiencia" className="experiencia-secao">
+        <div className="projetos-container">
+          <h2>Experiência e Formação</h2>
+          <p className="projetos-subtitulo">
+            Trajetória profissional e acadêmica: automação com Python, integração de dados entre ERPs, suporte ao cliente e Ciência da Computação.
+          </p>
+          <div className="experiencia-lista">
+            {EXPERIENCIAS_DATA.map((exp) => (
+              <article className="experiencia-item" key={exp.id}>
+                <div className="experiencia-cabecalho">
+                  <h3 className="card-titulo">{exp.cargo}</h3>
+                  <span className="experiencia-periodo">{exp.periodo}</span>
+                </div>
+                <p className="experiencia-empresa">{exp.empresa}</p>
+                <p className="card-descricao">{exp.descricao}</p>
+                <div className="badge-container">
+                  {exp.badges.map((badge, idx) => (
+                    <span className="badge" key={idx}>{badge}</span>
+                  ))}
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 4. SEÇÃO DE HABILIDADES E FERRAMENTAS */}
+      <section id="habilidades" className="habilidades-secao">
+        <div className="projetos-container">
+          <h2>Habilidades e Ferramentas</h2>
+          <p className="projetos-subtitulo">
+            Tecnologias e ferramentas com as quais trabalho e tenho familiaridade, organizadas por área.
+          </p>
+          <div className="habilidades-grid">
+            {HABILIDADES_DATA.map((grupo) => (
+              <article className="habilidade-card" key={grupo.id}>
+                <h3 className="card-titulo">{grupo.titulo}</h3>
+                <div className="badge-container">
+                  {grupo.itens.map((item) => (
+                    <span className="badge" key={item}>{item}</span>
+                  ))}
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 5. SEÇÃO DE PROJETOS */}
       <section id="projetos" className="projetos-secao">
         <div className="projetos-container">
           <h2>Projetos em Destaque</h2>
