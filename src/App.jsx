@@ -4,9 +4,9 @@ import './App.css'; // Conexão com o seu arquivo de estilos separado
 
 // Imports de Imagens
 import tropicaliaImg from './assets/Captura de tela de 2026-07-04 16-23-28.png';
-import animacronoImg from './assets/Captura de tela de 2026-07-04 16-43-33.png';
+import animacronoImg from './assets/animacrono.png';
 import blogSimpsonsImg from './assets/Captura de tela de 2026-07-04 16-50-52.png';
-import serbankImg from './assets/Captura de tela de 2026-07-04 16-55-45.png';
+import serbankImg from './assets/serbank.png';
 import controleEventosImg from './assets/Captura de tela de 2026-07-04 18-41-02.png';
 import zequinhaImg from './assets/Captura de tela de 2026-07-04 18-04-15.png';
 
@@ -14,11 +14,23 @@ import zequinhaImg from './assets/Captura de tela de 2026-07-04 18-04-15.png';
 const PROJETOS_DATA = [
   {
     id: 'animacrono',
-    tag: 'FRONT-END / STREAMING ECOSYSTEM',
-    titulo: 'AnimaCrono Platform',
-    descricao: 'Plataforma enciclopédica e nostálgica de animações organizada por gerações cronológicas. Traz carrosséis dinâmicos por categorias, páginas de ficha técnica detalhada e lista personalizada de favoritos persistida localmente.',
+    tag: 'FRONT-END / API INTEGRATION',
+    titulo: 'AnimaCrono',
+    descricao: 'Aplicação web de catálogo de filmes desenvolvida com React, Vite e TypeScript, consumindo a API do TMDB. Conta com página inicial com destaque e catálogos por década (anos 80, 90, 2000 e 2020), busca de filmes e página de detalhes com sinopse, nota e elenco. Deploy publicado no GitHub Pages.',
     imagem: animacronoImg,
-    badges: ['React.js', 'TypeScript', 'Vite', 'LocalStorage']
+    badges: ['React.js', 'TypeScript', 'Vite', 'API do TMDB'],
+    demo: 'https://andrezzacoelho.github.io/AnimaCrono/',
+    repo: 'https://github.com/AndrezzaCoelho/AnimaCrono'
+  },
+  {
+    id: 'serbank',
+    tag: 'MOBILE DEVELOPMENT / FINTECH',
+    titulo: 'SerBank — App Bancário',
+    descricao: 'Aplicativo bancário mobile desenvolvido com React Native, Expo e TypeScript. Conta com cadastro e login de usuário, tela inicial com saldo, metas e transações, histórico e fluxo completo de Pix (valor, contatos, QR Code e comprovante). Os dados são persistidos localmente com AsyncStorage e a versão web está publicada no GitHub Pages para demonstração.',
+    imagem: serbankImg,
+    badges: ['React Native', 'Expo', 'TypeScript', 'AsyncStorage'],
+    demo: 'https://andrezzacoelho.github.io/SerBank/',
+    repo: 'https://github.com/AndrezzaCoelho/SerBank'
   },
   {
     id: 'simpsons',
@@ -26,7 +38,9 @@ const PROJETOS_DATA = [
     titulo: 'Blog Simpsons',
     descricao: 'Blog temático focado na listagem e detalhamento de personagens. O projeto implementa renderização dinâmica de páginas com roteamento estruturado, componentização modular e consumo de dados através de uma API externa.',
     imagem: blogSimpsonsImg,
-    badges: ['Angular', 'Ionic', 'TypeScript / API']
+    badges: ['Angular', 'Ionic', 'TypeScript / API'],
+    demo: 'https://andrezzacoelho.github.io/Blog-Simpsons/',
+    repo: 'https://github.com/AndrezzaCoelho/Blog-Simpsons'
   },
   {
     id: 'eventos',
@@ -35,14 +49,6 @@ const PROJETOS_DATA = [
     descricao: 'Aplicação web completa para gerenciamento de eventos com operações CRUD (Criar, Ler, Atualizar e Deletar). Implementa validação de formulários, manipulação assíncrona do DOM e simulação de persistência.',
     imagem: controleEventosImg,
     badges: ['JavaScript ES6+', 'DOM Manipulation', 'LocalStorage']
-  },
-  {
-    id: 'serbank',
-    tag: 'MOBILE DEVELOPMENT / FINTECH',
-    titulo: 'SerBank — Financial App',
-    descricao: 'Aplicativo móvel focado em controle analítico e serviços financeiros. Conta com fluxo seguro de autenticação (telas de Login e Cadastro) e navegação tipada nativa entre telas para gerenciamento de contas.',
-    imagem: serbankImg,
-    badges: ['React Native', 'TypeScript', 'Mobile Navigation']
   },
   {
     id: 'tropicalia',
@@ -81,16 +87,17 @@ function App() {
       {/* 2. SEÇÃO HERO */}
       <header id="sobre" className="hero">
         <p className="hero-tag">
-          Estudante de Ciência da Computação & Estagiária de Automação
+          Desenvolvedora Júnior | Python, Automação e Análise de Dados
         </p>
         <h1 className="hero-titulo">
           Construindo automações robustas e <span>sistemas eficientes</span>.
         </h1>
         <p className="hero-descricao">
-          Estudante de Ciência da Computação apaixonada por transformar linhas de código em soluções reais.
-          Transito entre o desenvolvimento Front-End criando interfaces modernas e funcionais para web e mobile
-          e a automação no Back-End, onde gerencio fluxos de dados em sistemas ERP. Sou uma entusiasta da tecnologia,
-          sempre buscando aprender novas ferramentas e evoluir a cada projeto.
+          Estudante de Ciência da Computação na UNINASSAU (6º período) com 1 ano de experiência
+          em automação com Python e integração de dados entre sistemas ERP. Desenvolvo aplicações
+          web e mobile com React, React Native e TypeScript, e transformo processos manuais em
+          soluções automatizadas. Busco uma oportunidade júnior em desenvolvimento ou automação
+          para continuar evoluindo e entregar resultados reais.
         </p>
         <div className="btn-container">
           <a href="#projetos" className="btn-principal">Explorar Projetos</a>
@@ -122,6 +129,20 @@ function App() {
                       <span className="badge" key={idx}>{badge}</span>
                     ))}
                   </div>
+                  {(projeto.demo || projeto.repo) && (
+                    <div className="card-links">
+                      {projeto.demo && (
+                        <a href={projeto.demo} target="_blank" rel="noopener noreferrer" className="card-link-demo">
+                          Ver projeto
+                        </a>
+                      )}
+                      {projeto.repo && (
+                        <a href={projeto.repo} target="_blank" rel="noopener noreferrer" className="card-link-repo">
+                          <FaGithub /> GitHub
+                        </a>
+                      )}
+                    </div>
+                  )}
                 </div>
               </div>
             ))}

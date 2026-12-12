@@ -269,7 +269,6 @@ html, body {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-top: auto; 
   padding-top: 12px;
 }
 
@@ -280,6 +279,47 @@ html, body {
   border-radius: 6px;
   font-size: 0.72rem;
   font-weight: 500;
+}
+
+.card-links {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+.card-link-demo, .card-link-repo {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 16px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.card-link-demo {
+  background-color: var(--cor-caramelo);
+  color: #0b0f19;
+}
+
+.card-link-demo:hover {
+  background-color: var(--cor-caramelo-hover);
+  transform: translateY(-2px);
+}
+
+.card-link-repo {
+  background-color: transparent;
+  color: var(--texto-claro);
+  border: 1px solid var(--borda);
+}
+
+.card-link-repo:hover {
+  background-color: var(--bg-secundario);
+  border-color: var(--texto-cinza);
+  transform: translateY(-2px);
 }
 
 /* ==========================================================================
