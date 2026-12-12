@@ -3,7 +3,7 @@ import { FaLinkedin, FaGithub, FaWhatsapp, FaEnvelope } from 'react-icons/fa';
 import './App.css'; // Conexão com o seu arquivo de estilos separado
 
 // Imports de Imagens
-import tropicaliaImg from './assets/Captura de tela de 2026-07-04 16-23-28.png';
+import tropicaliaImg from './assets/tropicalia.png';
 import animacronoImg from './assets/animacrono.png';
 import blogSimpsonsImg from './assets/Captura de tela de 2026-07-04 16-50-52.png';
 import serbankImg from './assets/serbank.png';
@@ -60,9 +60,9 @@ const PROJETOS_DATA = [
     id: 'tropicalia',
     tag: 'FRONT-END / E-COMMERCE',
     titulo: 'Tropicália Flowers',
-    descricao: 'Plataforma de e-commerce interativa voltada para a venda de arranjos tropicais. Conta com catálogo dinâmico de produtos, gerenciamento estruturado de carrinho de compras e persistência de dados local.',
+    descricao: 'Loja virtual de flores tropicais com catálogo de produtos, busca pelo nome da flor, promoções, carrinho de compras e páginas de login, cadastro e contato. Conta ainda com modo de acessibilidade para daltônicos e persistência de dados local.',
     imagem: tropicaliaImg,
-    badges: ['JavaScript', 'LocalStorage', 'HTML5/CSS3'],
+    badges: ['JavaScript', 'HTML5/CSS3', 'LocalStorage', 'Acessibilidade'],
     demo: 'https://andrezzacoelho.github.io/Tropicalia_Flowers/',
     repo: 'https://github.com/AndrezzaCoelho/Tropicalia_Flowers'
   },
@@ -123,16 +123,6 @@ const PROJETOS_DATA = [
     badges: ['JavaScript', 'HTML5', 'CSS3'],
     demo: 'https://andrezzacoelho.github.io/challenge-amigo-secreto/',
     repo: 'https://github.com/AndrezzaCoelho/challenge-amigo-secreto'
-  },
-  {
-    id: 'tropicalia01',
-    tag: 'FRONT-END / E-COMMERCE',
-    titulo: 'Tropicália Flowers · Vercel',
-    descricao: 'Versão da plataforma de e-commerce de arranjos tropicais publicada na Vercel, com catálogo dinâmico de produtos e carrinho de compras.',
-    imagem: tropicaliaImg,
-    badges: ['JavaScript', 'HTML5/CSS3', 'Vercel'],
-    demo: 'https://tropicalia-flowers-jcjulio20060s-projects.vercel.app',
-    repo: 'https://github.com/AndrezzaCoelho/Tropicalia_Flowers01'
   }
 ];
 
