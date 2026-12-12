@@ -9,6 +9,13 @@ import blogSimpsonsImg from './assets/Captura de tela de 2026-07-04 16-50-52.png
 import serbankImg from './assets/serbank.png';
 import controleEventosImg from './assets/Captura de tela de 2026-07-04 18-41-02.png';
 import zequinhaImg from './assets/Captura de tela de 2026-07-04 18-04-15.png';
+import foodExplorerImg from './assets/food-explorer.jpg';
+import monksImg from './assets/monks.png';
+import robonotasImg from './assets/robonotas.png';
+import amigoSecretoImg from './assets/amigo-secreto.png';
+import perfilUsuarioImg from './assets/perfil-usuario.png';
+import portfolioWebImg from './assets/portfolio-web.png';
+import jogoAmigoSecretoImg from './assets/jogo-amigo-secreto.png';
 
 // Objeto de dados para evitar repetição de HTML (Código DRY)
 const PROJETOS_DATA = [
@@ -25,7 +32,7 @@ const PROJETOS_DATA = [
   {
     id: 'serbank',
     tag: 'MOBILE DEVELOPMENT / FINTECH',
-    titulo: 'SerBank — App Bancário',
+    titulo: 'SerBank · App Bancário',
     descricao: 'Aplicativo bancário mobile desenvolvido com React Native, Expo e TypeScript. Conta com cadastro e login de usuário, tela inicial com saldo, metas e transações, histórico e fluxo completo de Pix (valor, contatos, QR Code e comprovante). Os dados são persistidos localmente com AsyncStorage e a versão web está publicada no GitHub Pages para demonstração.',
     imagem: serbankImg,
     badges: ['React Native', 'Expo', 'TypeScript', 'AsyncStorage'],
@@ -48,7 +55,8 @@ const PROJETOS_DATA = [
     titulo: 'Controle de Eventos',
     descricao: 'Aplicação web completa para gerenciamento de eventos com operações CRUD (Criar, Ler, Atualizar e Deletar). Implementa validação de formulários, manipulação assíncrona do DOM e simulação de persistência.',
     imagem: controleEventosImg,
-    badges: ['JavaScript ES6+', 'DOM Manipulation', 'LocalStorage']
+    badges: ['JavaScript ES6+', 'DOM Manipulation', 'LocalStorage'],
+    repo: 'https://github.com/AndrezzaCoelho/Sistema_de_Cadastro_e_Controle_Eventos'
   },
   {
     id: 'tropicalia',
@@ -56,7 +64,9 @@ const PROJETOS_DATA = [
     titulo: 'Tropicália Flowers',
     descricao: 'Plataforma de e-commerce interativa voltada para a venda de arranjos tropicais. Conta com catálogo dinâmico de produtos, gerenciamento estruturado de carrinho de compras e persistência de dados local.',
     imagem: tropicaliaImg,
-    badges: ['JavaScript', 'LocalStorage', 'HTML5/CSS3']
+    badges: ['JavaScript', 'LocalStorage', 'HTML5/CSS3'],
+    demo: 'https://andrezzacoelho.github.io/Tropicalia_Flowers/',
+    repo: 'https://github.com/AndrezzaCoelho/Tropicalia_Flowers'
   },
   {
     id: 'zequinha',
@@ -64,7 +74,87 @@ const PROJETOS_DATA = [
     titulo: 'Zequinha em Olinda',
     descricao: 'Jogo de adivinhação e aventura com temática cultural do Carnaval de Pernambuco. Desenvolvido em Java, o projeto desafia o usuário a encontrar o personagem escondido usando dicas lógicas e elementos gráficos gerados via código.',
     imagem: zequinhaImg,
-    badges: ['Processing 4', 'Java', 'Game Logic', 'Canvas Graphics']
+    badges: ['Processing 4', 'Java', 'Game Logic', 'Canvas Graphics'],
+    repo: 'https://github.com/AndrezzaCoelho/Jogo-Zequinha'
+  },
+  {
+    id: 'robonotas',
+    tag: 'AUTOMAÇÃO / PYTHON',
+    titulo: 'RoboNotas · XML para Excel',
+    descricao: 'Ferramenta em Python que automatiza a leitura de arquivos XML de Notas Fiscais de Serviço (NFS-e) e gera relatórios detalhados em Excel, com extração de CNPJ, razão social e impostos e cálculo automático de retenções. Elimina a digitação manual em processos contábeis.',
+    imagem: robonotasImg,
+    badges: ['Python', 'Automação', 'XML', 'Excel'],
+    repo: 'https://github.com/AndrezzaCoelho/XML-to-Excel-Automator'
+  },
+  {
+    id: 'food-explorer',
+    tag: 'FULLSTACK / E-COMMERCE',
+    titulo: 'Food Explorer',
+    descricao: 'Aplicação web para exploração e gerenciamento de pedidos de alimentos, com login, cadastro de conta, cardápio, pedidos e área do usuário, integrada a um backend.',
+    imagem: foodExplorerImg,
+    badges: ['JavaScript', 'Node.js', 'Autenticação'],
+    demo: 'https://food-explorer-sepia-gamma.vercel.app/',
+    repo: 'https://github.com/AndrezzaCoelho/Food-Explorer'
+  },
+  {
+    id: 'monks',
+    tag: 'FRONT-END / LANDING PAGE',
+    titulo: 'Landing Page Monks',
+    descricao: 'Landing page institucional responsiva desenvolvida como estudo de caso de interface moderna para e-commerce, com HTML5 semântico, acessibilidade (WCAG) e JavaScript orientado a objetos.',
+    imagem: monksImg,
+    badges: ['HTML5', 'CSS3', 'JavaScript', 'Acessibilidade'],
+    demo: 'https://andrezzacoelho.github.io/case123_monks/',
+    repo: 'https://github.com/AndrezzaCoelho/case123_monks'
+  },
+  {
+    id: 'perfil-usuario',
+    tag: 'FULLSTACK / DESAFIO TÉCNICO',
+    titulo: 'Perfil de Usuário · Sync360',
+    descricao: 'Desafio técnico fullstack de gestão de perfil de usuário, com aplicação web completa para cadastrar, editar e persistir informações de perfil de forma intuitiva.',
+    imagem: perfilUsuarioImg,
+    badges: ['React', 'Node.js', 'MySQL'],
+    demo: 'https://sync-360-desafio.vercel.app',
+    repo: 'https://github.com/AndrezzaCoelho/Perfil_do_usuario'
+  },
+  {
+    id: 'amigo-secreto',
+    tag: 'FRONT-END / INTERATIVO',
+    titulo: 'Sorteio Amigo Secreto',
+    descricao: 'Aplicação interativa de sorteio de amigo secreto direto no navegador, com cadastro de participantes, visualização da lista e sorteio de forma prática e divertida.',
+    imagem: amigoSecretoImg,
+    badges: ['JavaScript', 'HTML5', 'CSS3'],
+    demo: 'https://andrezzacoelho.github.io/challenge-amigo-secreto/',
+    repo: 'https://github.com/AndrezzaCoelho/challenge-amigo-secreto'
+  },
+  {
+    id: 'tropicalia01',
+    tag: 'FRONT-END / E-COMMERCE',
+    titulo: 'Tropicália Flowers · Vercel',
+    descricao: 'Versão da plataforma de e-commerce de arranjos tropicais publicada na Vercel, com catálogo dinâmico de produtos e carrinho de compras.',
+    imagem: tropicaliaImg,
+    badges: ['JavaScript', 'HTML5/CSS3', 'Vercel'],
+    demo: 'https://tropicalia-flowers-jcjulio20060s-projects.vercel.app',
+    repo: 'https://github.com/AndrezzaCoelho/Tropicalia_Flowers01'
+  },
+  {
+    id: 'portfolio-web',
+    tag: 'FRONT-END / PORTFÓLIO',
+    titulo: 'Portfólio Web',
+    descricao: 'Primeira versão do meu portfólio de desenvolvimento web, vitrine dos projetos e da minha transição de carreira para a tecnologia.',
+    imagem: portfolioWebImg,
+    badges: ['HTML5', 'CSS3', 'JavaScript'],
+    demo: 'https://andrezzacoelho.github.io/portfolio-web-andrezza/',
+    repo: 'https://github.com/AndrezzaCoelho/portfolio-web-andrezza'
+  },
+  {
+    id: 'estudos-git',
+    tag: 'ESTUDOS / GIT',
+    titulo: 'Jornada de Estudos em Git',
+    descricao: 'Repositório que documenta minha jornada de aprendizado em Git, dos comandos básicos aos conceitos avançados de controle de versão, com exemplos práticos e anotações.',
+    imagem: jogoAmigoSecretoImg,
+    badges: ['Git', 'GitHub', 'Controle de Versão'],
+    demo: 'https://andrezzacoelho.github.io/jogo_amigo_secreto/',
+    repo: 'https://github.com/AndrezzaCoelho/jogo_amigo_secreto'
   }
 ];
 
@@ -72,7 +162,7 @@ const EXPERIENCIAS_DATA = [
   {
     id: 'agr',
     cargo: 'Estagiária de Automação',
-    empresa: 'AGR Contábil — Recife/PE',
+    empresa: 'AGR Contábil · Recife/PE',
     periodo: 'nov/2025 – nov/2026',
     descricao: 'Automação de processos com Python e integração e manipulação de dados entre sistemas ERP (Gclick, Jettax e Domínio). Desenvolvimento de ferramentas com Python e IA generativa, como o robô conversor de XML para Excel e o gerenciador de certificado digital, além de validação de documentos e apoio em tecnologia.',
     badges: ['Python', 'Automação', 'ERPs', 'IA Generativa', 'Excel']
@@ -80,7 +170,7 @@ const EXPERIENCIAS_DATA = [
   {
     id: 'contax',
     cargo: 'Atendente de Suporte',
-    empresa: 'Contax — Recife/PE',
+    empresa: 'Contax · Recife/PE',
     periodo: 'fev/2013 – out/2013',
     descricao: 'Atendimento e suporte ao cliente em call center, com resolução de demandas, registro de atendimentos e comunicação clara e paciente.',
     badges: ['Suporte ao Cliente', 'Comunicação', 'Atendimento']
@@ -88,7 +178,7 @@ const EXPERIENCIAS_DATA = [
   {
     id: 'giraffas',
     cargo: 'Operadora de Caixa',
-    empresa: 'Giraffas — Recife/PE',
+    empresa: 'Giraffas · Recife/PE',
     periodo: 'fev/2011 – out/2012',
     descricao: 'Atendimento ao cliente e operação de caixa, com responsabilidade, organização e trabalho em equipe em ambiente de ritmo intenso.',
     badges: ['Atendimento ao Cliente', 'Organização', 'Trabalho em Equipe']
@@ -96,7 +186,7 @@ const EXPERIENCIAS_DATA = [
   {
     id: 'uninassau',
     cargo: 'Bacharelado em Ciência da Computação',
-    empresa: 'UNINASSAU — Recife/PE',
+    empresa: 'UNINASSAU · Recife/PE',
     periodo: '6º período · conclusão dez/2027',
     descricao: 'Formação em andamento com projetos acadêmicos em Java, Spring Boot e Angular, além de estudos em estruturas de dados, banco de dados, linguagens formais e redes neurais.',
     badges: ['Ciência da Computação', 'Java', 'Spring Boot', 'Angular']
@@ -122,13 +212,13 @@ const HABILIDADES_DATA = [
   {
     id: 'ferramentas',
     titulo: 'Ferramentas e Sistemas',
-    itens: ['Git', 'GitHub', 'Figma', 'ERPs (Gclick, Jettax, Domínio)', 'Metodologias Ágeis', 'Linux (comandos básicos)']
+    itens: ['Git', 'GitHub', 'Figma', 'UX/UI', 'ERPs (Gclick, Jettax, Domínio)', 'Metodologias Ágeis', 'Linux (comandos básicos)']
   }
 ];
 
 const PALAVRAS_CHAVE = [
   'Python', 'Automação', 'Análise de Dados', 'React', 'React Native', 'TypeScript',
-  'JavaScript', 'SQL', 'ERP', 'IA Generativa', 'Desenvolvimento Web', 'Desenvolvimento Mobile'
+  'JavaScript', 'SQL', 'ERP', 'IA Generativa', 'UX/UI', 'Desenvolvimento Web', 'Desenvolvimento Mobile'
 ];
 
 function App() {
@@ -142,9 +232,9 @@ function App() {
         </h2>
         <div className="nav-links">
           <a href="#sobre">Sobre</a>
+          <a href="#projetos">Projetos</a>
           <a href="#experiencia">Experiência</a>
           <a href="#habilidades">Habilidades</a>
-          <a href="#projetos">Projetos</a>
           <a href="#contato">Contato</a>
         </div>
       </nav>
@@ -158,12 +248,12 @@ function App() {
           Transformo processos manuais em <span>automações que economizam tempo</span>.
         </h1>
         <p className="hero-descricao">
-          Sou Andrezza Coelho, desenvolvedora júnior e estudante de Ciência da Computação na
-          UNINASSAU. Tenho 1 ano de experiência prática com automação em Python, integração de
-          dados entre sistemas ERP e ferramentas com IA generativa — trabalho que reduziu tarefas
-          repetitivas e deu mais confiabilidade aos dados. Também desenvolvo aplicações web e
-          mobile com React, React Native e TypeScript, do front-end ao banco de dados. Sou focada,
-          persistente e aprendo rápido: quando assumo um problema, vou até encontrar a solução.
+          Sou Andrezza Coelho. O que me define como profissional é a persistência: quando assumo
+          um problema, estudo, testo e vou até encontrar a solução. Foi assim que aprendi
+          automação na prática e que construí cada projeto deste portfólio. Sou focada, organizada
+          e gosto de entender o processo antes de automatizar, porque tecnologia boa é a que
+          resolve o problema de verdade, não só a que funciona. Também valorizo comunicação
+          clara: explico o que estou fazendo, peço retorno e aprendo rápido com cada desafio novo.
         </p>
         <div className="palavras-chave">
           {PALAVRAS_CHAVE.map((palavra) => (
@@ -175,6 +265,52 @@ function App() {
           <a href="#contato" className="btn-secundario">Entrar em Contato</a>
         </div>
       </header>
+
+      {/* 5. SEÇÃO DE PROJETOS */}
+      <section id="projetos" className="projetos-secao">
+        <div className="projetos-container">
+          <h2>Projetos em Destaque</h2>
+          <p className="projetos-subtitulo">
+            Uma seleção de aplicações desenvolvidas para consolidar conceitos de arquitetura, interface, banco de dados e lógica de programação.
+          </p>
+          
+          {/* GRID DINÂMICO DE CARDS */}
+          <div className="projetos-grid">
+            {PROJETOS_DATA.map((projeto) => (
+              <div className="card" key={projeto.id}>
+                <div className="card-imagem-container">
+                  <img src={projeto.imagem} alt={projeto.titulo} className="card-img" />
+                </div>
+                <div className="card-conteudo">
+                  <div className="card-tag">{projeto.tag}</div>
+                  <h3 className="card-titulo">{projeto.titulo}</h3>
+                  <p className="card-descricao">{projeto.descricao}</p>
+                  <div className="badge-container">
+                    {projeto.badges.map((badge, idx) => (
+                      <span className="badge" key={idx}>{badge}</span>
+                    ))}
+                  </div>
+                  {(projeto.demo || projeto.repo) && (
+                    <div className="card-links">
+                      {projeto.demo && (
+                        <a href={projeto.demo} target="_blank" rel="noopener noreferrer" className="card-link-demo">
+                          Ver projeto
+                        </a>
+                      )}
+                      {projeto.repo && (
+                        <a href={projeto.repo} target="_blank" rel="noopener noreferrer" className="card-link-repo">
+                          <FaGithub /> GitHub
+                        </a>
+                      )}
+                    </div>
+                  )}
+                </div>
+              </div>
+            ))}
+          </div>
+
+        </div>
+      </section>
 
       {/* 3. SEÇÃO DE EXPERIÊNCIA */}
       <section id="experiencia" className="experiencia-secao">
@@ -222,52 +358,6 @@ function App() {
               </article>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* 5. SEÇÃO DE PROJETOS */}
-      <section id="projetos" className="projetos-secao">
-        <div className="projetos-container">
-          <h2>Projetos em Destaque</h2>
-          <p className="projetos-subtitulo">
-            Uma seleção de aplicações desenvolvidas para consolidar conceitos de arquitetura, interface, banco de dados e lógica de programação.
-          </p>
-          
-          {/* GRID DINÂMICO DE CARDS */}
-          <div className="projetos-grid">
-            {PROJETOS_DATA.map((projeto) => (
-              <div className="card" key={projeto.id}>
-                <div className="card-imagem-container">
-                  <img src={projeto.imagem} alt={projeto.titulo} className="card-img" />
-                </div>
-                <div className="card-conteudo">
-                  <div className="card-tag">{projeto.tag}</div>
-                  <h3 className="card-titulo">{projeto.titulo}</h3>
-                  <p className="card-descricao">{projeto.descricao}</p>
-                  <div className="badge-container">
-                    {projeto.badges.map((badge, idx) => (
-                      <span className="badge" key={idx}>{badge}</span>
-                    ))}
-                  </div>
-                  {(projeto.demo || projeto.repo) && (
-                    <div className="card-links">
-                      {projeto.demo && (
-                        <a href={projeto.demo} target="_blank" rel="noopener noreferrer" className="card-link-demo">
-                          Ver projeto
-                        </a>
-                      )}
-                      {projeto.repo && (
-                        <a href={projeto.repo} target="_blank" rel="noopener noreferrer" className="card-link-repo">
-                          <FaGithub /> GitHub
-                        </a>
-                      )}
-                    </div>
-                  )}
-                </div>
-              </div>
-            ))}
-          </div>
-
         </div>
       </section>
 

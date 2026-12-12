@@ -2,13 +2,13 @@
    RESET & DESIGN SYSTEM BLINDADO
    ========================================================================== */
 :root {
-  --bg-principal: #0b0f19;      
-  --bg-secundario: #111827;     
+  --bg-principal: #0c111d;      
+  --bg-secundario: #121a2a;     
   --cor-caramelo: #eccc6d;       
   --cor-caramelo-hover: #f1d88a; 
   --texto-claro: #f3f4f6;       
-  --texto-cinza: #9ca3af;       
-  --borda: #1f2937;              
+  --texto-cinza: #a8b3c7;       
+  --borda: #22304a;              
   --gradiente-hero: linear-gradient(135deg, #eccc6d 0%, #f1d88a 100%); 
   --sombra-card: 0 10px 30px -15px rgba(0, 0, 0, 0.5);
   --fonte-principal: 'Inter', system-ui, -apple-system, sans-serif;
@@ -47,7 +47,7 @@ html, body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0 10%;
+  padding: 0 6%;
   z-index: 1000;
 }
 
@@ -87,9 +87,12 @@ html, body {
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
-  padding: 120px 10% 60px 10%;
-  max-width: 1000px;
-  margin: 0 auto;
+  padding: 150px 6% 80px 6%;
+  max-width: none;
+  margin: 0;
+  background:
+    radial-gradient(700px 420px at 12% 18%, rgba(236, 204, 109, 0.09), transparent 65%),
+    radial-gradient(600px 400px at 88% 8%, rgba(80, 120, 220, 0.10), transparent 65%);
 }
 
 .hero-tag {
@@ -121,7 +124,7 @@ html, body {
   font-size: clamp(1rem, 1.8vw, 1.1rem);
   line-height: 1.7;
   margin-bottom: 40px;
-  max-width: 750px;
+  max-width: 780px;
 }
 
 .btn-container {
@@ -173,13 +176,13 @@ html, body {
   background-color: var(--bg-secundario);
   border-top: 1px solid var(--borda);
   border-bottom: 1px solid var(--borda);
-  padding: 100px 10%;
+  padding: 90px 6%;
   width: 100%;
 }
 
 .projetos-container {
-  max-width: 1200px;
-  margin: 0 auto;
+  max-width: 1280px;
+  margin: 0;
 }
 
 .projetos-container h2 {
@@ -187,6 +190,15 @@ html, body {
   font-weight: 800;
   color: #ffffff;
   margin-bottom: 12px;
+  padding-left: 16px;
+  border-left: 4px solid var(--cor-caramelo);
+}
+
+.projetos-subtitulo {
+  color: var(--texto-cinza);
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 760px;
 }
 
 .projetos-grid {
@@ -327,14 +339,14 @@ html, body {
    ========================================================================== */
 .footer {
   background-color: var(--bg-principal);
-  padding: 80px 10% 40px 10%;
+  padding: 80px 6% 40px 6%;
   border-top: 1px solid var(--borda);
   width: 100%;
 }
 
 .footer-container {
-  max-width: 1200px;
-  margin: 0 auto;
+  max-width: 1280px;
+  margin: 0;
   display: flex;
   flex-direction: column;
 }
@@ -472,7 +484,7 @@ html, body {
   flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 40px;
-  max-width: 750px;
+  max-width: 860px;
 }
 
 .palavra-chave {
@@ -486,7 +498,7 @@ html, body {
 }
 
 .experiencia-secao, .habilidades-secao {
-  padding: 100px 10%;
+  padding: 90px 6%;
   width: 100%;
 }
 
