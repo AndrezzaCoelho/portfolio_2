@@ -181,7 +181,8 @@ html, body {
 }
 
 .projetos-container {
-  max-width: 1280px;
+  width: 100%;
+  max-width: none;
   margin: 0;
 }
 
@@ -203,7 +204,7 @@ html, body {
 
 .projetos-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap: 32px;
   margin-top: 40px;
 }
@@ -345,7 +346,8 @@ html, body {
 }
 
 .footer-container {
-  max-width: 1280px;
+  width: 100%;
+  max-width: none;
   margin: 0;
   display: flex;
   flex-direction: column;
@@ -558,7 +560,7 @@ html, body {
 
 .habilidades-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 32px;
   margin-top: 40px;
 }
@@ -592,9 +594,19 @@ html, body {
   .navbar {
     padding: 0 5%;
   }
+  .nav-logo {
+    font-size: 1rem;
+    white-space: nowrap;
+  }
   .nav-links {
-    gap: 14px;
-    font-size: 0.85rem;
+    gap: 12px;
+    font-size: 0.8rem;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+  }
+  .nav-links::-webkit-scrollbar {
+    display: none;
   }
   .experiencia-secao, .habilidades-secao {
     padding: 60px 5%;
